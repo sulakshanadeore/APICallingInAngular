@@ -22,11 +22,11 @@
             <td>{{s.studName}}</td>
             <td>{{s.birthDate}}</td>
             <td>{{s.city}}</td>
-            <td><button>Edit</button>
-            <button>Delete</button></td>
+            <td><button (click)="update(s)">Edit</button>
+            <button (click)="delete(s)">Delete</button></td>
 
 
         </tr>
     </tbody>
-    <button>Create</button>
+    <button (click)="add()">Create</button>
 </table>

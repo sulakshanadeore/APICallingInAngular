@@ -1,6 +1,6 @@
 export class Student
 {
-    rollNo: number;
+    rollNo?: number;
   studName: string;
   birthDate: Date;
   city: string;

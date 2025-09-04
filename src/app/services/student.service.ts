@@ -14,4 +14,24 @@ private apiurl="http://localhost:5228/api/SchoolStudent";
 return this.http.get<Student[]>(this.apiurl);
    }
 
+   newStudent(studnew:Student)
+   {
+    let studnew1:Student=new Student();
+    studnew1.studName=studnew.studName;
+    studnew1.birthDate=studnew.birthDate;
+    studnew1.city=studnew.city;
+      return this.http.post<Student>(this.apiurl,studnew1);
+   }
+
+   editStudent( id:number,studnewdata:Student)
+   {
+    return this.http.put<void>(`${this.apiurl}/${id}`,studnewdata);
+   }
+
+   deleteStudent(id:number)
+   {
+
+    return this.http.delete<void>(`${this.apiurl}/${id}`);
+   }
+
 }
