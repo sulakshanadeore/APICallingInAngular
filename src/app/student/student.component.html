@@ -1,0 +1,32 @@
+<!-- <p>student works!</p>
+<ul>
+<li *ngFor="let s of studData">
+   
+        {{s.rollNo}}---{{s.studName}}---{{s.birthDate}}---{{s.city}}
+
+</li>
+</ul> -->
+<table border="1">
+    <thead>
+        <tr>
+            <th>RollNo</th>
+            <th>Student Name</th>
+            <th>BirthDate</th>
+            <th>Student City</th>
+            <th>Operations</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr *ngFor="let s of studData">
+            <td> {{s.rollNo}}</td>
+            <td>{{s.studName}}</td>
+            <td>{{s.birthDate}}</td>
+            <td>{{s.city}}</td>
+            <td><button>Edit</button>
+            <button>Delete</button></td>
+
+
+        </tr>
+    </tbody>
+    <button>Create</button>
+</table>
