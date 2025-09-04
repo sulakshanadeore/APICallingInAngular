@@ -28,6 +28,11 @@ return this.http.get<Student[]>(this.apiurl);
     return this.http.put<void>(`${this.apiurl}/${id}`,studnewdata);
    }
 
+   findStudent(id:number)
+   {
+return this.http.get<Student>(`${this.apiurl}/${id}`);
+
+   }
    deleteStudent(id:number)
    {
 

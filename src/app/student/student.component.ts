@@ -9,6 +9,11 @@ import { Student } from '../services/Student';
 })
 export class StudentComponent implements OnInit {
 studData:Student[];
+studDetails:Student;
+rollNo:number;
+studName:string;
+city:string;
+birthDate:Date;
  constructor(private serviceObj:StudentService)
   {
 
@@ -34,6 +39,20 @@ this.serviceObj.getStudentsList().subscribe(
   "city": "Pune"
 }; 
 this.serviceObj.newStudent(newStud).subscribe(()=>this.ngOnInit());
+
+}
+
+details()
+{
+  let studrollno:number=this.rollNo;
+  this.serviceObj.findStudent(studrollno).subscribe(
+    data=>{
+  
+    this.studName=data.studName;
+    this.city=data.city;
+    this.birthDate=data.birthDate;
+     
+  }); 
 
 }
 
